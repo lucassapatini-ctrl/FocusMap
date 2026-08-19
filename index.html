@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusMap - Assistente de Acessibilidade Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="accessibility-bar" id="accessibilityBar">
+    <div class="brand">
+      <span class="logo-icon">🔍</span>
+      <span class="logo-text">FocusMap</span>
+    </div>
+
+    <div class="controls-group">
+      <div class="control-item">
+        <span class="control-label">Fonte:</span>
+        <button id="btn-font-decrease" title="Diminuir texto">A-</button>
+        <button id="btn-font-reset" title="Tamanho normal">A</button>
+        <button id="btn-font-increase" title="Aumentar texto">A+</button>
+      </div>
+
+      <div class="control-item">
+        <span class="control-label">Visual:</span>
+        <button id="btn-contrast" title="Alternar Alto Contraste">🌓 Contraste</button>
+        <button id="btn-dyslexic" title="Fonte para Dislexia">📖 Fonte Dislexia</button>
+      </div>
+
+      <div class="control-item">
+        <span class="control-label">Voz:</span>
+        <button id="btn-speak" title="Ler texto selecionado">🔊 Ler Seleção</button>
+        <button id="btn-stop-speak" class="btn-danger" title="Parar leitura">⏹️ Parar</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content" id="mainContent">
+    <section class="hero">
+      <h1>Bem-vindo ao FocusMap</h1>
+      <p class="subtitle">Um site acessível projetado para oferecer a melhor experiência visual e de leitura para todos os usuários.</p>
+    </section>
+
+    <section class="cards-grid">
+      <article class="card">
+        <h3>🔍 Leitura Facilitada</h3>
+        <p>Ajuste o tamanho do texto rapidamente através da barra superior para melhorar a legibilidade sem quebrar o layout da página.</p>
+      </article>
+
+      <article class="card">
+        <h3>🌓 Alto Contraste</h3>
+        <p>Alterne para o modo de alto contraste para reduzir a fadiga visual e facilitar a navegação em ambientes escuros.</p>
+      </article>
+
+      <article class="card">
+        <h3>🔊 Síntese de Voz</h3>
+        <p>Selecione qualquer trecho de texto neste site e clique em "Ler Seleção" para ouvir o conteúdo sendo lido em voz alta.</p>
+      </article>
+    </section>
+
+    <section class="demo-section">
+      <h2>Teste a Leitura por Voz</h2>
+      <p class="demo-text">
+        Selecione este parágrafo com o mouse e clique no botão "Ler Seleção" na barra superior do FocusMap. A ferramenta utilizará a síntese de voz nativa do seu navegador para ler o texto em voz alta.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 FocusMap - Projeto Open Source de Acessibilidade Web.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
